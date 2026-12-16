@@ -1,0 +1,162 @@
+{
+  "SURFACES": {
+    "stoneC": "port/cobblestone_floor_04_Diffuse.jpg",
+    "stoneN": "port/cobblestone_floor_04_nor_gl.jpg",
+    "stoneR": "port/cobblestone_floor_04_Rough.jpg",
+    "limeC": "port/rough_plaster_03_Diffuse.jpg",
+    "limeN": "port/rough_plaster_03_nor_gl.jpg",
+    "limeR": "port/rough_plaster_03_Rough.jpg",
+    "oakC": "port/wood_table_worn_Diffuse.jpg",
+    "oakN": "port/wood_table_worn_nor_gl.jpg",
+    "oakR": "port/wood_table_worn_Rough.jpg",
+    "clothN": "port/fabric_pattern_05_nor_gl.jpg",
+    "clothR": "port/fabric_pattern_05_Rough.jpg"
+  },
+  "PORT_FILES": {
+    "k-table": "port/k-table.glb",
+    "k-lantern-hanging": "port/k-lantern-hanging.glb",
+    "k-pottedplant": "port/k-pottedplant.glb",
+    "k-stall-stool": "port/k-stall-stool.glb",
+    "k-stall-bench": "port/k-stall-bench.glb",
+    "k-barrel": "port/k-barrel.glb",
+    "k-crate": "port/k-crate.glb"
+  },
+  "QUAY_SOUNDS": {
+    "beach-seagull1": "port/beach-seagull1.mp3",
+    "bicycle-bell1": "port/bicycle-bell1.mp3"
+  },
+  "SCANS": {
+    "coral_rock": "reef/scans/coral_rock.web.glb",
+    "coral_staghorn": "reef/scans/coral_staghorn.web.glb",
+    "coral_acropora": "reef/scans/coral_acropora.web.glb",
+    "coral_pocillopora": "reef/scans/coral_pocillopora.web.glb",
+    "coral_brain": "reef/scans/coral_brain.web.glb",
+    "coral_porites": "reef/scans/coral_porites.web.glb",
+    "turtle": "reef/scans/turtle.web.glb",
+    "angelfish": "reef/scans/angelfish.web.glb",
+    "parrotfish": "reef/scans/parrotfish.web.glb",
+    "goatfish": "reef/scans/goatfish.web.glb"
+  },
+  "SAND": [
+    "reef/scans/coast_sand_01_c.webp",
+    "reef/scans/coast_sand_01_n.webp",
+    "reef/scans/coral_gravel_c.webp"
+  ],
+  "REEF_ASSETS": {
+    "7041": "reef/7041.glb",
+    "7050": "reef/7050.glb",
+    "7054": "reef/7054.glb",
+    "7057": "reef/7057.glb",
+    "7058": "reef/7058.glb",
+    "7062": "reef/7062.glb",
+    "7064": "reef/7064.glb",
+    "7075": "reef/7075.glb",
+    "7078": "reef/7078.glb",
+    "WoodenTorch_Fire": "reef/WoodenTorch_Fire.glb",
+    "Rock_Moss_3": "reef/Rock_Moss_3.glb"
+  },
+  "SHOP_ASSETS": {
+    "1": "shops/1/game.glb",
+    "2": "shops/2/game.glb",
+    "8": "shops/8/game.glb",
+    "17": "shops/17/game.glb",
+    "35": "shops/35/game.glb",
+    "42": "shops/42/game.glb",
+    "43": "shops/43/game.glb",
+    "91": "shops/91/game.glb",
+    "95": "shops/95/game.glb",
+    "116": "shops/116/game.glb",
+    "134": "shops/134/game.glb",
+    "148": "shops/148/game.glb",
+    "164": "shops/164/raw.glb"
+  },
+  "CAST_ASSETS": {
+    "2": "cast/monkey_d._luffy.glb",
+    "3": "cast/tony_tony_chopper.glb",
+    "4": "cast/roronoa.glb"
+  },
+  "WAVE34": "sound/splash.mp3",
+  "WATER_SOUND": "sound/bubbles.mp3",
+  "CABIN_GLTF": "rail/cabin.glb",
+  "RAIL_FILES": [
+    "rail/engine.glb",
+    "rail/wagon.glb"
+  ],
+  "SHIP_FILES": [
+    "ships/merry.glb",
+    "ships/sunny.glb"
+  ],
+  "FLIGHT_FX": {
+    "air": {
+      "channels": 2,
+      "rate": 22050,
+      "base64": "sound/air.pcm"
+    },
+    "swish": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/swish.pcm"
+    },
+    "push": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/push.pcm"
+    },
+    "stride0": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/stride0.pcm"
+    },
+    "stride1": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/stride1.pcm"
+    },
+    "stride2": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/stride2.pcm"
+    },
+    "stride3": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/stride3.pcm"
+    },
+    "cloth": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/cloth.pcm"
+    },
+    "plant": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/plant.pcm"
+    },
+    "wood": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/wood.pcm"
+    },
+    "weight": {
+      "channels": 1,
+      "rate": 22050,
+      "base64": "sound/weight.pcm"
+    }
+  },
+  "LIVE_AUDIO": {
+    "air": "sound/air.mp3",
+    "sea": "sound/sea.mp3",
+    "surge": "sound/surge.mp3",
+    "wake": "sound/wake.mp3",
+    "jump": "sound/jump.mp3",
+    "land": "sound/land.mp3",
+    "fire": "sound/fire.mp3",
+    "rail": "sound/rail.mp3",
+    "whistle": "sound/whistle.mp3",
+    "thrust": "sound/thrust.mp3",
+    "jet": "sound/jet.mp3",
+    "door": "sound/door.mp3",
+    "foot": "sound/foot.mp3",
+    "cloth": "sound/cloth.mp3"
+  }
+}

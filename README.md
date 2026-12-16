@@ -1,47 +1,63 @@
 # 水之都 · Water Seven
 
-**[进入水之都，在线试玩](https://flint-z.github.io/Water-Seven/)**　·　[操作指南](#操作指南)　·　[本地运行](#本地运行)　·　[素材与致谢](CREDITS.md)
+**[在线试玩](https://flint-z.github.io/Water-Seven/)**　·　**[下载离线版 ZIP（约 85 MB）](https://github.com/flint-Z/Water-Seven/raw/refs/heads/main/release/Water-Seven-V34-Offline.zip)**　·　[修改游戏](#修改游戏)　·　[素材与致谢](CREDITS.md)
 
-从花窗码头出发，骑上布鲁穿过拱桥下的水街。你可以潜入海底看珊瑚，也可以搭上海上列车，找个靠窗的位置看海。想换个视角？登上桑尼号，试一次风来炮。
+从花窗码头骑上布鲁，沿着水街穿过拱桥。潜入海底看珊瑚，乘海上列车去海湾，最后登上桑尼号，试一次风来炮。
 
-这是一款用 Three.js 和 WebGL 2 制作的非官方《海贼王》同人网页游戏。推荐使用电脑、键盘和支持 WebGL 2 的新版浏览器。首次加载约 79 MB，手机触控暂未完整适配。
+这是用 Three.js 和 WebGL 2 制作的非官方《海贼王》同人网页游戏。推荐用电脑、键盘和新版浏览器，手机触控暂未完整适配。
 
-## 操作指南
+## 直接玩
 
-第一次玩，等花窗码头出现后按 **E** 骑上布鲁，按住 **W** 出发，用 **A / D** 转向。按 **P** 可以打开航线菜单。
+- **在线玩**　点上面的在线试玩，首次加载约 79 MB。
+- **离线玩**　下载 [release 文件夹里的 ZIP](release/)，解压后双击 **Water-Seven.html**，不需要安装软件或启动服务器。
+- GitHub 的 **Code → Download ZIP** 会下载整个开发工程。只想玩游戏，请选上面的离线版。
+
+## 第一次出航
+
+等花窗码头出现，按 **E** 骑上布鲁，按住 **W** 出发，用 **A / D** 转向。按 **P** 打开航线菜单。
 
 | 场景 | 操作 |
 | --- | --- |
-| 水街骑行 | **W / S** 前进或后退，**A / D** 转向，**Shift** 加速 |
-| 水下探索 | **U** 入水，**Q** 下潜，**空格** 上浮 |
-| 返回水面 | 浮到水面后按 **U** 召回布鲁，再按 **E** 骑上去 |
-| 海上列车 | 按 **5** 前往车站，按 **E** 上车。按 **W** 沿过道走，靠窗时按 **E** 入座 |
-| 送别梅利号 | 按 **6** 前往海湾，按住 **W** 靠近，再按画面提示长按 **E** |
-| 桑尼号喷射 | 按 **7** 登船，按住 **空格** 蓄力，松开喷射 |
+| 水街骑行 | W / S 前进或后退，A / D 转向，Shift 加速 |
+| 水下探索 | U 入水，Q 下潜，空格上浮。回到水面按 U 召回布鲁，再按 E 骑上去 |
+| 海上列车 | 按 5 前往车站，E 上车，W 沿过道走，靠窗时按 E 入座 |
+| 送别梅利号 | 按 6 前往海湾，按住 W 靠近，再按提示长按 E |
+| 桑尼号喷射 | 按 7 登船，按住空格蓄力，松开喷射 |
 
-## 本地运行
+## 修改游戏
 
-下载并解压仓库，或用 Git 克隆项目。在包含 `index.html` 的目录中，用 Python 3 启动本地静态服务器。
+下载完整仓库并解压，安装 Node.js 20 或更新版本。在包含 package.json 的目录中打开终端，首次运行以下命令。
 
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
+~~~sh
+npm ci
+npm run build
+~~~
 
-浏览器打开 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)。如果系统使用 `python3` 命令，请将上面的 `python` 替换为 `python3`。结束时在终端按 **Ctrl + C**。
+双击生成的 **dist/Water-Seven.html** 预览。改完文件后再运行一次 `npm run build`，刷新浏览器即可。构建不会覆盖线上版或离线发布包。
 
-直接双击 `index.html` 可能会被浏览器拦截资源请求。若加载失败，请确认使用 HTTP 地址，并保留完整的 `assets/` 目录。
+### 从哪里改起
 
-## 仓库内容
-
-这里提供的是可直接部署的 V34 网页版。游戏逻辑已打包压缩，仓库未包含完整开发工程。
-
-| 文件 | 用途 |
+| 想改什么 | 对应文件 |
 | --- | --- |
-| `index.html`、`style.css` | 网页入口和界面样式 |
-| `load.js` | 加载资源、解压并显示进度 |
-| `game.js` | 打包后的游戏逻辑与 Three.js 运行代码 |
-| `assets/` | 模型、贴图和音效的压缩资源包 |
+| 游戏入口、渲染循环、镜头 | [src/game.js](src/game.js)、[src/world.js](src/world.js) |
+| 操作、场景切换和互动 | [src/play.js](src/play.js)、[src/player.js](src/player.js) |
+| 街区布局和建筑 | [src/plan.js](src/plan.js)、[src/city.js](src/city.js)、[src/town.js](src/town.js) |
+| 水面、海底和落水效果 | [src/lagoon.js](src/lagoon.js)、[src/reef.js](src/reef.js)、[src/splash34.js](src/splash34.js) |
+| 列车与船只 | [src/rail.js](src/rail.js)、[src/ships.js](src/ships.js) |
+| 网页布局和样式 | [index.html](index.html) 是构建模板，[style.css](style.css) 控制界面外观 |
+| 模型与贴图 | [assets/](assets/) 下有 49 个 GLB 和 14 张纹理。[resources.json](resources.json) 记录引用路径 |
+| 构建与依赖 | [build.mjs](build.mjs) 生成单文件游戏，package.json 和 package-lock.json 记录依赖版本 |
+
+**替换模型**　例如替换 [assets/ships/sunny.glb](assets/ships/sunny.glb) 后重新构建。若新模型的原点、比例或节点名不同，还需要在 src/ships.js 中调整。
+
+**替换音效**　例如将自有的落水声放到 assets/sound/splash.mp3，重新构建即可。原音效随游戏打包，构建时通过 [audio-map.json](audio-map.json) 从 docs/assets 读取，优先使用同路径的本地替换文件。PCM 的采样率和声道数见 resources.json。
+
+### 发布目录
+
+- [docs/](docs/) 是当前 GitHub Pages 站点。里面的 .bin 是浏览器加载的压缩资源包。构建时需要保留这个目录。
+- [release/](release/) 存放可以离线运行的版本。根目录的 index.html 和 docs/index.html 都不适合直接双击试玩。
+- dist/ 是本机构建输出，不提交到仓库。
 
 ## 素材与致谢
 
-模型、纹理、音效和第三方代码的来源与许可见 [CREDITS.md](CREDITS.md)。原作角色及相关权利归各自权利人所有。仓库未为整个项目指定统一的开源许可证，复用前请核对各项授权。
+模型、纹理、音效及第三方代码的来源和许可见 [CREDITS.md](CREDITS.md)。原作角色及相关权利归各自权利人所有。请勿单独分发[効果音ラボ](https://soundeffect-lab.info/agreement/)的音效。项目未指定统一开源许可证，复用前请核对各项授权。
