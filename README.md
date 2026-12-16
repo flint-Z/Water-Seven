@@ -1,6 +1,8 @@
 # 水之都 · Water Seven
 
-**[在线试玩](https://flint-z.github.io/Water-Seven/)**　·　**[下载离线版 ZIP（约 85 MB）](https://github.com/flint-Z/Water-Seven/raw/refs/heads/main/release/Water-Seven-V34-Offline.zip)**　·　[修改游戏](#修改游戏)　·　[素材与致谢](CREDITS.md)
+**[在线试玩](https://flint-z.github.io/Water-Seven/)**　·　**[下载离线版 ZIP（约 85 MB）](https://github.com/flint-Z/Water-Seven/raw/refs/heads/main/release/Water-Seven-V34-Offline.zip)**　·　[本地修改](#本地修改)　·　[使用许可](LICENSE.md)　·　[素材与致谢](CREDITS.md)
+
+> **仅限个人非商业学习和游玩。** 可以在本地修改、调试和练习。flint-Z 保留原创部分的著作权，不授权商用、闭源整合或另行发布原版及修改版。详见[个人学习与游玩许可](LICENSE.md)。
 
 从花窗码头骑上布鲁，沿着水街穿过拱桥。潜入海底看珊瑚，乘海上列车去海湾，最后登上桑尼号，试一次风来炮。
 
@@ -24,7 +26,7 @@
 | 送别梅利号 | 按 6 前往海湾，按住 W 靠近，再按提示长按 E |
 | 桑尼号喷射 | 按 7 登船，按住空格蓄力，松开喷射 |
 
-## 修改游戏
+## 本地修改
 
 下载完整仓库并解压，安装 Node.js 20 或更新版本。在包含 package.json 的目录中打开终端，首次运行以下命令。
 
@@ -60,4 +62,4 @@ npm run build
 
 ## 素材与致谢
 
-模型、纹理、音效及第三方代码的来源和许可见 [CREDITS.md](CREDITS.md)。原作角色及相关权利归各自权利人所有。请勿单独分发[効果音ラボ](https://soundeffect-lab.info/agreement/)的音效。项目未指定统一开源许可证，复用前请核对各项授权。
+模型、纹理、音效及第三方代码的来源和许可见 [CREDITS.md](CREDITS.md)。其中的 MIT 等许可仅适用于对应的第三方内容。原作角色及相关权利归各自权利人所有。请勿单独分发[効果音ラボ](https://soundeffect-lab.info/agreement/)的音效。
