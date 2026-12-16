@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>水之都 · 海上航线 V34</title>
+<link rel="stylesheet" href="./style.css"></head>
+<body>
+<div id="boarding" role="status"><strong>水之都</strong><span id="phase">准备港口和街区</span><progress max="10" value="1"></progress></div>
+<canvas id="sea"></canvas><canvas id="logbook" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
+<div id="hud">
+<div id="card" class="plate"><div id="badge"><svg width="31" height="31" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h22v14H5z M5 7l11 8L27 7 M5 21l8-8m6 0 8 8 M3 25q3 3 6 0t6 0 6 0 7 0"/></svg></div><div><div id="sub">水巷邮差 · 自由航行</div><div id="goal">拱桥水街</div></div></div>
+<div id="tools"><button id="shoot">剧情取景 V</button><button id="rooftops">玩家飞跃 L</button><button id="market">逛市集 Y</button><button id="atlas">全城 M</button><button id="accept">靠岸 E</button><button id="view">视角 C</button><button id="sound">声音开</button><button id="full">全屏 F</button><button id="pause">暂停 P</button></div>
+<div id="status" class="plate" hidden><span id="needle">➤</span><span id="hint"></span></div>
+<div id="lines" class="plate" hidden></div><div id="dial" class="plate"><span id="speed">0.0</span> 节</div>
+<div id="guide" class="plate"><span><kbd>W</kbd><kbd>S</kbd>进退</span><span><kbd>A</kbd><kbd>D</kbd>转向</span><span><kbd>空格</kbd>刹车</span><span><kbd>Shift</kbd>加速</span><span><kbd>J</kbd>接单</span><span><kbd>H</kbd>隐藏界面</span></div>
+<div id="toast" class="plate" hidden></div>
+<div id="touch"><div><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button></div><div><button data-key="KeyS">倒</button><button data-key="Space">停</button><button data-key="KeyW">进</button></div></div>
+</div>
+<div id="notice" hidden><div id="panel" class="plate"><small>水 巷 邮 差</small><h1 id="title"></h1><div id="info"></div><button id="resume">继续</button><button id="reset">回到南港</button></div></div>
+<div id="caption" hidden></div>
+<section id="studio" class="plate" hidden>
+<header><strong>水之都　<span id="cutname"></span></strong><span id="slate"></span><span>全部 21 镜</span><select id="allCuts" aria-label="全部镜头"></select><button id="exitshoot">返回游戏 V</button></header>
+<div id="takes"></div>
+<input aria-label="本镜进度" type="range" min="0" max="1000" id="scrub" value="0">
+<header><button id="recordAll">从头连播</button><button id="continue">从本镜连播 ↵</button><button id="oneShot">只拍本段</button><button id="highlight">倒数第二跳 B</button><button id="sideview">侧拍五层 C</button><button id="notes">送别字幕 开 T</button><button id="voice">台词 / 批量</button><button id="original" title="移除本镜导入的台词，回到默认声音">还原本镜</button><button id="score">载入配乐</button><input type="file" id="voicefile" accept="audio/*" multiple hidden><input type="file" id="scorefile" accept="audio/*" hidden>
+<label>底音 <input aria-label="配乐音量" type="range" id="gain" min="0" max="100" value="32"></label></header>
+<header><span id="cue"></span><span id="levels"></span></header>
+<footer>L 玩家飞跃　H 收起或展开　空格 暂停　R 重来　PgUp / PgDn 换镜　WASD 移动　Q / E 升降　拖动环视　滚轮调焦　双击回正　K 驾船　F 全屏　[ ] 调速　N 音效</footer></section>
+<script src="./load.js"></script>
+</body></html>
+
